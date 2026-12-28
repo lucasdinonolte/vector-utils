@@ -145,8 +145,8 @@ const computeBoundingBoxAndMutate = (path: TPath) => {
 
   let minX = Infinity,
     minY = Infinity,
-    maxX = 0,
-    maxY = 0;
+    maxX = -Infinity,
+    maxY = -Infinity;
 
   for (let i = 0; i < anchors.length; i++) {
     const p = anchors[i]!.point;
